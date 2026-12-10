@@ -1,79 +1,101 @@
 
 <div align="center">
 
-# CHEVO
+# 👋 Hey, I'm CHEVO
 
-**Founder & Owner of Orbit Studios · Indie Game Developer · FiveM Developer**
+### Founder & Owner of Orbit Studios
+### Indie Game Developer | FiveM Developer
 
-🎮 Currently developing a game
+![Status](https://img.shields.io/badge/Currently-Developing%20a%20Game-2EA44F?style=for-the-badge&logo=unrealengine&logoColor=white)
 
-*Turning creative ideas into interactive experiences.*
+<br>
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Lua](https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white)
+
+![Unreal Engine](https://img.shields.io/badge/Unreal%20Engine%205-313131?style=for-the-badge&logo=unrealengine&logoColor=white)
+![FiveM](https://img.shields.io/badge/FiveM-F40552?style=for-the-badge&logo=fivem&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge)
+
+*Turning ideas into interactive experiences.*
 
 </div>
 
 ---
 
-## About Me
+## 👨‍💻 About Me
 
-I'm CHEVO, an independent game developer, FiveM developer, and the founder and owner of **Orbit Studios**. My work focuses on game development, multiplayer experiences, and software solutions that combine functionality, creativity, and thoughtful design.
+I'm CHEVO, an independent game developer, FiveM developer, and the founder and owner of **Orbit Studios**.
 
-I'm currently developing independent games with Unreal Engine 5 while continuing to explore modern development technologies and improve my technical skills. I approach each project with a focus on clean implementation, performance, usability, and long-term maintainability.
+My work focuses on developing original games, multiplayer systems, custom resources, and innovative software solutions. I'm passionate about technology, creative development, and transforming ambitious ideas into functional digital experiences.
 
-## Orbit Studios
+I'm continuously expanding my technical knowledge while developing projects with a focus on creativity, performance, and quality.
 
-**Independent Game & Software Development Studio**
+## 🪐 Orbit Studios
 
-Orbit Studios is my independent development studio, focused on creating original games, interactive experiences, and software projects. Our vision is to turn ambitious ideas into engaging, polished products through creativity, experimentation, and continuous improvement.
+> Independent Game & Software Development Studio
 
-- Independent game development
-- Multiplayer and cooperative gameplay experiences
-- Interactive systems and game mechanics
-- Software development and digital solutions
+Orbit Studios is an independent development studio focused on creating original games and interactive digital experiences.
 
-## FiveM Development
+Our vision is to combine creativity and technology to develop engaging, innovative, and memorable projects.
 
-I develop custom resources and gameplay systems for the FiveM ecosystem, with an emphasis on roleplay experiences, intuitive interfaces, and configurable solutions.
+**Development Areas**
 
-- Custom FiveM scripts and resources
-- QBCore and ESX ecosystem development
-- Client-side and server-side gameplay systems
-- NUI interfaces and roleplay mechanics
-- Resource configuration and optimization
+- Independent Game Development
+- Multiplayer & Cooperative Experiences
+- Gameplay Systems & Mechanics
+- Software Development
+- Interactive Digital Experiences
 
-## Technologies & Tools
+## 🎮 Game Development
 
-<div align="left">
+Currently developing an independent game using Unreal Engine 5.
 
-![Unreal Engine](https://img.shields.io/badge/Unreal%20Engine%205-202020?style=flat-square&logo=unrealengine&logoColor=white)
-![FiveM](https://img.shields.io/badge/FiveM-202020?style=flat-square&logo=fivem&logoColor=white)
-![Lua](https://img.shields.io/badge/Lua-202020?style=flat-square&logo=lua&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-202020?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-202020?style=flat-square&logo=css&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-202020?style=flat-square&logo=javascript&logoColor=white)
-![Git](https://img.shields.io/badge/Git-202020?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-202020?style=flat-square&logo=github&logoColor=white)
+- Unreal Engine 5
+- Blueprint Visual Scripting
+- Multiplayer Game Systems
+- Gameplay Design
+- User Interface Development
+- Game Prototyping
 
-</div>
+## ⚡ FiveM Development
 
-## Current Focus
+Developing custom resources and gameplay systems for the FiveM ecosystem.
 
-| Area | Focus |
+- QBCore & ESX Development
+- Custom Scripts & Resources
+- Client & Server-Side Systems
+- NUI Interface Development
+- Roleplay Mechanics
+- Resource Optimization
+
+## 🛠️ Current Focus
+
+| Project | Status |
 | :--- | :--- |
-| Game Development | Building an independent game with Unreal Engine 5 |
-| Orbit Studios | Developing original projects and establishing a studio identity |
-| FiveM | Creating custom resources and multiplayer roleplay systems |
-| Software Development | Improving technical skills and building maintainable solutions |
+| Independent Game Development | 🟢 In Development |
+| Orbit Studios | 🟢 Active |
+| FiveM Development | 🟢 Active |
+| Learning New Technologies | 🔵 Ongoing |
 
-## Development Philosophy
+## 📌 Development Philosophy
 
-I believe great projects are built through consistent iteration, attention to detail, and a willingness to learn. My goal is to create software and games that are enjoyable to use, technically sound, and built with a clear purpose.
+I believe that great projects are built through creativity, dedication, continuous learning, and attention to detail.
+
+My goal is to create meaningful digital experiences while constantly improving my skills as a developer.
 
 ---
 
 <div align="center">
 
-**CHEVO / ORBIT STUDIOS**
+### CHEVO × ORBIT STUDIOS
 
-*Create. Develop. Evolve.*
+**CREATE · DEVELOP · EVOLVE**
+
+*Building the future, one project at a time.*
 
 </div>
